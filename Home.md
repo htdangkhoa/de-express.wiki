@@ -1,5 +1,3 @@
-# Welcome to the de-express wiki!
-
 > `de-express` is a simple way to use [express](http://expressjs.com/) with ES6 decorators.
 
 ## Install
