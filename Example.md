@@ -1,5 +1,3 @@
-# Example
-
 ## example.controller.js
 
 ```js
