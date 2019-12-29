@@ -1,0 +1,53 @@
+# Example
+
+## example.controller.js
+
+```js
+import { Get } from 'de-express/decorator';
+
+class ExampleController {
+  @Get()
+  async greeting() {
+    return { message: 'Hello world!!!' };
+  }
+}
+
+export default ExampleController;
+```
+
+## example.module.js
+
+```js
+import { Module } from 'de-express/decorator';
+import ExampleController from './example.controller';
+
+export default
+@Module(ExampleController)
+class ExampleModule {}
+```
+
+## App
+
+```js
+import Factory from 'de-express';
+import ServerError from 'de-express/middleware/server-error';
+import NotFoundError from 'de-express/middleware/not-found-error';
+import ExampleModule from './example.module';
+
+const port = process.env.PORT || 8080;
+
+const isLog = process.env.NODE_ENV !== 'production';
+
+const { app } = Factory.create(ExampleModule, isLog).applyMiddlewares(
+  ServerError(),
+  NotFoundError(),
+);
+
+const bootstrap = () => {
+  app.listen(port, () => {
+    console.log(`Server is serving on port ${port}...`);
+  });
+};
+
+bootstrap(); // => Server is serving on port 8080...
+```
