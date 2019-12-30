@@ -1,5 +1,7 @@
 ![Interceptors](https://raw.githubusercontent.com/htdangkhoa/de-express/master/arts/interceptors.svg)
 
+The functions placed in `@Interceptors` decorator will be executed or also transform to new data before it is sent to client side.
+
 ```js
 import { Controller, Get, Interceptors } from 'de-express/decorator';
 
