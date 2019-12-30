@@ -26,7 +26,7 @@ $ yarn add de-express
 }
 ```
 
-## Lifecycle
+## Working flow
 
 ![Lifecycle](https://raw.githubusercontent.com/htdangkhoa/de-express/master/arts/lifecycle.svg)
 
