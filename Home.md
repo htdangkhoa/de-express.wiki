@@ -26,6 +26,9 @@ $ yarn add de-express
 }
 ```
 
+## Lifecycle
+![Lifecycle](https://raw.githubusercontent.com/htdangkhoa/de-express/master/arts/lifecycle.svg)
+
 ## Getting Started
 
 - [Controller](https://github.com/htdangkhoa/de-express/wiki/Controller)
