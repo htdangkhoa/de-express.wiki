@@ -27,6 +27,7 @@ $ yarn add de-express
 ```
 
 ## Lifecycle
+
 ![Lifecycle](https://raw.githubusercontent.com/htdangkhoa/de-express/master/arts/lifecycle.svg)
 
 ## Getting Started
@@ -35,3 +36,8 @@ $ yarn add de-express
 - [Module](https://github.com/htdangkhoa/de-express/wiki/Module)
 - [Factory](https://github.com/htdangkhoa/de-express/wiki/Factory)
 - [Example](https://github.com/htdangkhoa/de-express/wiki/Example)
+
+## Advance usage
+
+- [Interceptors](https://github.com/htdangkhoa/de-express/wiki/Interceptors)
+- [Hooks](https://github.com/htdangkhoa/de-express/wiki/Hooks)
