@@ -6,17 +6,22 @@ import NotFoundError from 'de-express/middleware/not-found-error';
 
 const port = process.env.PORT || 8080;
 
-const { app } = Factory.setViewEngine('html', swig.renderFile)
-  .setViewDir('./views'))
-  .applyMiddlewares(<express_middleware>)
-  .create(<your_module>) // Ex: .create(AppModule)
-  .applyMiddlewares(ServerError(), NotFoundError());
+const bootstrap = async () => {
+  const instance = await Factory.applyMiddlewares(helmet())
+    .setViewEngine('html', swig.renderFile) // Optional.
+    .setViewDir(resolve(process.cwd(), 'example/views')) // Optional.
+    .create(AppModule);
 
-const bootstrap = () => {
-  app.listen(port, () => {
-    console.log(`Server is serving on port ${port}...`);
-  });
+  const { app } = instance.applyMiddlewares(ServerError(), NotFoundError());
+
+  return app;
 };
 
-bootstrap();
+(async () => {
+  const app = await bootstrap();
+
+  await app.listen(port);
+
+  console.log(`Server is serving on port ${port}...`);
+})();
 ```
