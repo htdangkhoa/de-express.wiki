@@ -1,6 +1,6 @@
 ![Hooks](https://raw.githubusercontent.com/htdangkhoa/de-express/master/arts/hooks.svg)
 
-The functions placed in `@Hooks` decorator will be executed before starting the server. And if you return something in hook function, it will be assigned to Express request.
+The functions placed in `@Hooks` decorator will be executed before starting the server. And if you return something (should be json object) in hook function, it will be assigned to `Express` request.
 
 ```js
 import { Module, Hooks } from 'de-express/decorator';
