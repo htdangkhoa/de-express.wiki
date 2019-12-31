@@ -1,3 +1,5 @@
+> Controller is responsible for handling incoming requests and returning responses to the client.
+
 ```js
 import { Get, Render, Controller } from 'de-express/decorator';
 
