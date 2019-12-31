@@ -35,6 +35,7 @@ $ yarn add de-express
 - [Controller](https://github.com/htdangkhoa/de-express/wiki/Controller)
 - [Module](https://github.com/htdangkhoa/de-express/wiki/Module)
 - [Factory](https://github.com/htdangkhoa/de-express/wiki/Factory)
+- [Decorators](https://github.com/htdangkhoa/de-express/wiki/Decorators)
 - [Example](https://github.com/htdangkhoa/de-express/wiki/Example)
 
 ## Advance usage
