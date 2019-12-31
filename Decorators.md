@@ -214,13 +214,13 @@ interceptors(req, res) {
 class UserController {}
 ```
 
-### Module(controller, [, controller...])
+### Module(controller [, controller...])
 
 > Module as an Express application. It'll map all paths and method are defined in controllers to Express application.
 
 | Property                      | Type         | Default |
 | ----------------------------- | ------------ | ------- |
-| controller, [, controller...] | `Controller` | None    |
+| controller [, controller...] | `Controller` | None    |
 
 ```js
 @Module(UserController)
