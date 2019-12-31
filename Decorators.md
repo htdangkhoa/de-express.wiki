@@ -233,7 +233,7 @@ class AppModule {}
 
 | Property                 | Type       | Default |
 | ------------------------ | ---------- | ------- |
-| function [, function...] | `function` | ''      |
+| function [, function...] | `function` | None    |
 
 ```js
 @Module(UserController)
