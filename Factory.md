@@ -10,7 +10,7 @@
 | debug    | `Boolean` | true    |
 
 ```js
-Factory.create(AppModule, false)
+await Factory.create(AppModule, false)
   .then(({ app }) => {
     app.listen(8080);
   })
