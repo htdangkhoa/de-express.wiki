@@ -10,7 +10,7 @@
 | options  | `Boolean` or `Object` | None    |
 
 ```js
-await Factory.create(AppModule, true|false) // Enable log.
+Factory.create(AppModule, true|false) // Enable log.
   .then(({ app }) => {
     app.listen(8080);
   })
@@ -20,7 +20,7 @@ await Factory.create(AppModule, true|false) // Enable log.
 ```
 
 ```js
-await Factory.create(AppModule,{
+Factory.create(AppModule,{
   multer: <multer_option>, // Please see https://github.com/expressjs/multer#multeropts
   debug: true|false
 })
