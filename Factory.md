@@ -1,22 +1,35 @@
 ## APIs
 
-### async create(module, debug)
+### async create(module, options)
 
 > Map everything is defined at Module and Controller to Express application.
 
-| Property | Type      | Default |
-| -------- | --------- | ------- |
-| module   | `Module`  | None    |
-| debug    | `Boolean` | true    |
+| Property | Type                  | Default |
+|----------|-----------------------|---------|
+| module   | `Module`              | None    |
+| options  | `Boolean` or `Object` | None    |
 
 ```js
-await Factory.create(AppModule, false)
+await Factory.create(AppModule, true|false) // Enable log.
   .then(({ app }) => {
     app.listen(8080);
   })
   .catch((error) => {
     throw error;
   });
+```
+
+```js
+await Factory.create(AppModule,{
+  multer: <multer_option>, // Please see https://github.com/expressjs/multer#multeropts
+  debug: true|false
+})
+.then(({ app }) => {
+  app.listen(8080);
+})
+.catch((error) => {
+  throw error;
+});
 ```
 
 ### applyMiddlewares(middleware [, middleware...])
