@@ -1,3 +1,5 @@
+> See: https://github.com/htdangkhoa/de-express/tree/master/example
+
 ## example.controller.js
 
 ```js
