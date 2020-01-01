@@ -36,16 +36,20 @@ const port = process.env.PORT || 8080;
 
 const isLog = process.env.NODE_ENV !== 'production';
 
-const { app } = Factory.create(ExampleModule, isLog).applyMiddlewares(
-  ServerError(),
-  NotFoundError(),
-);
+const bootstrap = async () => {
+  const { app } = await Factory.applyMiddlewares(
+    bodyParser.json(),
+    bodyParser.urlencoded({ extended: true })
+  ).create(ExampleModule, isLog);
 
-const bootstrap = () => {
-  app.listen(port, () => {
-    console.log(`Server is serving on port ${port}...`);
-  });
+  return app;
 };
 
-bootstrap(); // => Server is serving on port 8080...
+(async () => {
+  const app = await bootstrap();
+
+  app.listen(8080, () => {
+    console.log(`Server is serving on port 8080...`);
+  });
+})(); // => Server is serving on port 8080...
 ```
