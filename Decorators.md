@@ -184,7 +184,7 @@ render(req, res) {
 
 ### Multer(options [, options...])
 
-> [Multer](https://github.com/expressjs/multer) is a node.js middleware for handling `multipart/form-data`.
+> Accept a mix of files, specified by fields. An object with arrays of files will be stored in req.files. [See here](https://github.com/expressjs/multer#fieldsfields).
 
 | Property               | Type     | Default |
 | ---------------------- | -------- | ------- |
@@ -195,6 +195,37 @@ render(req, res) {
   { name: 'images', maxCount: 2 }
 )
 multer(req, res) {
+  // Doing something...
+}
+```
+
+### UploadFile(name)
+
+> Accept a single file with the name fieldname. The single file will be stored in req.file. [See here](https://github.com/expressjs/multer#singlefieldname).
+
+| Property | Type     | Default |
+| -------- | -------- | ------- |
+| name     | `String` | None    |
+
+```js
+@UploadFile('avatar')
+uploadFile(req, res) {
+  // Doing something...
+}
+```
+
+### UploadFiles(name, maxCount)
+
+> Accept an array of files, all with the name fieldname. Optionally error out if more than maxCount files are uploaded. The array of files will be stored in req.files. [See here](https://github.com/expressjs/multer#arrayfieldname-maxcount).
+
+| Property | Type     | Default |
+| -------- | -------- | ------- |
+| name     | `String` | None    |
+| maxCount | `Number` | 1       |
+
+```js
+@UploadFiles('avatars', 2)
+uploadFiles(req, res) {
   // Doing something...
 }
 ```
@@ -244,16 +275,21 @@ interceptors(req, res) {
 }
 ```
 
-### Controller(prefix)
+### Controller(prefix, requestHandler [, requestHandler...])
 
 > Controller is responsible for handling incoming requests and returning responses to the client.
 
-| Property | Type     | Default |
-| -------- | -------- | ------- |
-| prefix   | `String` | ''      |
+| Property                             | Type             | Default |
+| ------------------------------------ | ---------------- | ------- |
+| prefix                               | `String`         | '/'     |
+| requestHandler [, requestHandler...] | `RequestHandler` | []      |
 
 ```js
-@Controller('/user')
+@Controller('/user', (req, res, next) => {
+  // Middleware.
+
+  return next();
+})
 class UserController {}
 ```
 
