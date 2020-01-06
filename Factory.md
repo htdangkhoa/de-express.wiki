@@ -20,7 +20,7 @@ Factory.create(AppModule, true|false) // Enable log.
 ```
 
 ```js
-Factory.create(AppModule,{
+Factory.create(AppModule, {
   multer: <multer_option>, // Please see https://github.com/expressjs/multer#multeropts
   debug: true|false
 })
