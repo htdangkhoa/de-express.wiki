@@ -42,5 +42,6 @@ $ yarn add de-express
 
 - [Interceptors](https://github.com/htdangkhoa/de-express/wiki/Interceptors)
 - [Hooks](https://github.com/htdangkhoa/de-express/wiki/Hooks)
+- [Render](https://github.com/htdangkhoa/de-express/wiki/Render)
 - [Upload File](https://github.com/htdangkhoa/de-express/wiki/Upload-File)
 - [Middlewares](https://github.com/htdangkhoa/de-express/wiki/Middlewares)
