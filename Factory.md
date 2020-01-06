@@ -5,12 +5,12 @@
 > Map everything is defined at Module and Controller to Express application.
 
 | Property | Type                  | Default |
-|----------|-----------------------|---------|
+| -------- | --------------------- | ------- |
 | module   | `Module`              | None    |
 | options  | `Boolean` or `Object` | None    |
 
 ```js
-Factory.create(AppModule, true|false) // Enable log.
+Factory.create(AppModule, true | false) // Enable log.
   .then(({ app }) => {
     app.listen(8080);
   })
@@ -29,6 +29,26 @@ Factory.create(AppModule, {
 })
 .catch((error) => {
   throw error;
+});
+```
+
+### createSocketServer(options, callback)
+
+> Featuring the fastest and most reliable real-time engine.
+
+| Property | Type                          | Default |
+| -------- | ----------------------------- | ------- |
+| options  | `Socket.ServerOptions`        | {}      |
+| callback | `(io: Socket.Server) => void` | None    |
+
+```js
+Factory.createSocketServer({
+  transports: ['websocket'],
+  ..., // Please see: https://socket.io/docs/server-api/#new-Server-httpServer-options
+}, (io) => {
+  io.on('connection', (socket) => {
+    console.log(`new connection: ${socket.id}`);
+  });
 });
 ```
 
