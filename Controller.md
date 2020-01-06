@@ -15,16 +15,6 @@ class GeneralController {
 
     return { message: 'Hello world!!!' };
   }
-
-  @Get('/home')
-  @Render('index')
-  renderHome() {}
-
-  @Get('/home-with-message')
-  @Render('index')
-  renderHomeWithMessage() {
-    return { foo: 'bar' };
-  }
 }
 
 export default GeneralController;
