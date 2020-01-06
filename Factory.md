@@ -50,7 +50,7 @@ Factory.applyMiddlewares(
 
 ### setViewEngine(ext, fn)
 
-> Registers the given template engine callback as ext.
+> Registers the given template engine callback as ext. For more information, see [Using template engines with Express](http://expressjs.com/en/guide/using-template-engines.html).
 
 | Property | Type                                                                                    | Default |
 | -------- | --------------------------------------------------------------------------------------- | ------- |
