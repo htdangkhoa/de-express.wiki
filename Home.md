@@ -40,6 +40,7 @@ $ yarn add de-express
 
 ## Advance usage
 
+- [Multiple Modules](https://github.com/htdangkhoa/de-express/wiki/Multiple-Modules)
 - [Interceptors](https://github.com/htdangkhoa/de-express/wiki/Interceptors)
 - [Hooks](https://github.com/htdangkhoa/de-express/wiki/Hooks)
 - [Render](https://github.com/htdangkhoa/de-express/wiki/Render)
