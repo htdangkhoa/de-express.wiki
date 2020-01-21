@@ -293,14 +293,42 @@ interceptors(req, res) {
 class UserController {}
 ```
 
+### Injectable()
+
+> Injectable will make your class will be injected as a dependency.
+
+```js
+@Injectable()
+class UserService {}
+```
+
+## Dependencies(service [, service...])
+
+> Dependencies will provide all of function that you defined in your service class.
+
+| Property               | Type      | Default |
+| ---------------------- | --------- | ------- |
+| service [, service...] | `Service` | []      |
+
+```js
+export default
+@Controller()
+@Dependencies(UserService)
+class UserController {
+  constructor(userService) {
+    this.userService = userService;
+  }
+}
+```
+
 ### Module({ controllers: [controller...], imports: [module...] })
 
 > Module as an Express application. It'll map all paths and method are defined in controllers to Express application.
 
-| Property    | Type         | Default |
-|-------------|--------------|---------|
-| controllers | Controller[] | []      |
-| imports     | Module[]     | []      |
+| Property    | Type           | Default |
+| ----------- | -------------- | ------- |
+| controllers | `Controller[]` | []      |
+| imports     | `Module[]`     | []      |
 
 ```js
 @Module({
