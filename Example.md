@@ -22,7 +22,9 @@ import { Module } from 'de-express/decorator';
 import ExampleController from './example.controller';
 
 export default
-@Module(ExampleController)
+@Module({
+  controllers: [ExampleController],
+})
 class ExampleModule {}
 ```
 
