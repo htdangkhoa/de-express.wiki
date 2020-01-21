@@ -18,7 +18,7 @@ export default AppService;
 ## general.controller.js
 
 ```js
-import { Get, Render, Controller } from 'de-express/decorator';
+import { Get, Controller, Dependencies } from 'de-express/decorator';
 
 @Controller('/')
 @Dependencies(AppService)
