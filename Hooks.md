@@ -23,6 +23,8 @@ const useMongo = async () => {
 
 export default
 @Hooks(useMongo) // Make sure your application is connected to the database.
-@Module(<your_controllers>)
+@Module({
+  controllers: [<your_controller>, ...],
+})
 class AppModule {}
 ```
