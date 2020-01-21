@@ -27,7 +27,9 @@ export default ViewController;
 import { Module } from 'de-express/decorator';
 
 export default
-@Module(ViewController)
+@Module({
+  controllers: [ViewController],
+})
 class AppModule {}
 ```
 
