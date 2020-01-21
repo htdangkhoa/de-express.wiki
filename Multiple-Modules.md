@@ -5,7 +5,7 @@ import { Module } from 'de-express/decorator';
 
 export default
 @Module({
-  controllers: [<your_controllers>],
+  controllers: [<your_controller>, ...],
 })
 class AppModule1 {}
 ```
@@ -17,7 +17,7 @@ import { Module } from 'de-express/decorator';
 
 export default
 @Module({
-  controllers: [<your_controllers>],
+  controllers: [<your_controller>, ...],
   imports: [AppModule1],
 })
 class AppModule2 {}
