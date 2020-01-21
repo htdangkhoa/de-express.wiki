@@ -4,6 +4,9 @@
 import { Module } from 'de-express/decorator';
 
 export default
-@Module(<your_controllers>) // Ex: @Module(A, B, C,...)
+@Module({
+  controllers: [<your_controllers>, ...],
+  imports: [<your_module>, ...],
+})
 class AppModule {}
 ```
