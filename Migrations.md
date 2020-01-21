@@ -5,7 +5,7 @@ import { Module } from 'de-express/decorator';
 
 export default
 + @Module({
-+   controllers: [<your_controllers>, ...],
++   controllers: [<your_controller>, ...],
 +   imports: [<your_module>, ...],
 + })
 - @Module(<your_controllers>, ...)
