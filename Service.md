@@ -28,7 +28,7 @@ class GeneralController {
   }
 
   @Get()
-  async greeting(req, res) {
+  async greeting() {
     return this.appService.helloWorld();
   }
 }
