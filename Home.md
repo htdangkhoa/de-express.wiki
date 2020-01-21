@@ -47,3 +47,7 @@ $ yarn add de-express
 - [Upload File](https://github.com/htdangkhoa/de-express/wiki/Upload-File)
 - [Middlewares](https://github.com/htdangkhoa/de-express/wiki/Middlewares)
 - [Socket.io](https://github.com/htdangkhoa/de-express/wiki/Socket.io)
+
+## Migrations
+
+- [Migrations](https://github.com/htdangkhoa/de-express/wiki/Migrations)
