@@ -32,6 +32,7 @@ $ yarn add de-express
 
 ## Getting Started
 
+- [Structure](https://github.com/htdangkhoa/de-express/wiki/Structure)
 - [Controller](https://github.com/htdangkhoa/de-express/wiki/Controller)
 - [Module](https://github.com/htdangkhoa/de-express/wiki/Module)
 - [Factory](https://github.com/htdangkhoa/de-express/wiki/Factory)
