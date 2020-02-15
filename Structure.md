@@ -1,3 +1,5 @@
+> App structure
+
 ```
 .
 ├── public              # Express server static path
