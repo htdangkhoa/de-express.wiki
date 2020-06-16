@@ -56,15 +56,25 @@ Factory.createSocketServer({
 
 > Mounts the specified middleware function or functions at the root path.
 
-| Property                     | Type             | Default |
-| ---------------------------- | ---------------- | ------- |
-| middleware [, middleware...] | `RequestHandler` | None    |
+| Property                     | Type                                       | Default |
+|------------------------------|--------------------------------------------|---------|
+| middleware [, middleware...] | `RequestHandler`                           | None    |
+| middleware [, middleware...] | `{ url: string, handler: RequestHandler }` | None    |
+| middleware [, middleware...] | `{ url: RegExp, handler: RequestHandler }` | None    |
+
 
 ```js
 Factory.applyMiddlewares(
   helmet(),
   bodyParser.json(),
   bodyParser.urlencoded({ extended: false }),
+  {
+  url: /^\/home/,
+  handler: (req, res, next) => {
+    // ...
+
+    return next();
+  },
 );
 ```
 
